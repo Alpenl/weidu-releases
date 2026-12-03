@@ -1,0 +1,66 @@
+{
+  "deltas": [
+    {
+      "from_blake3": "607e5688d89400d4688d0534fdc5c4584ded38289b253b80de2cc18bef7fa1da",
+      "from_version_code": 25,
+      "from_version_name": "0.0.25",
+      "patch_blake3": "dc4f340fbf52583160b2e0bca0d2f7fbb26169be7d93b0efec97aa3bd37e6a94",
+      "patch_size_bytes": 10222333,
+      "urls": [
+        "https://raw.githubusercontent.com/Alpenl/weidu-releases/dist/patches/weidu-0.0.25-to-0.0.26-arm64.wdpatch",
+        "https://github.com/Alpenl/weidu-releases/raw/refs/heads/dist/patches/weidu-0.0.25-to-0.0.26-arm64.wdpatch"
+      ]
+    },
+    {
+      "from_blake3": "7d2d7f991cd7aa0bcad0f27b60c49422ea68e2c06bf60ecfe693dcabbf10c00c",
+      "from_version_code": 24,
+      "from_version_name": "0.0.24",
+      "patch_blake3": "c3f21bed1d461d4b5cf654740b072963188c2fbbc331718667339e363c59c5c0",
+      "patch_size_bytes": 11638626,
+      "urls": [
+        "https://raw.githubusercontent.com/Alpenl/weidu-releases/dist/patches/weidu-0.0.24-to-0.0.26-arm64.wdpatch",
+        "https://github.com/Alpenl/weidu-releases/raw/refs/heads/dist/patches/weidu-0.0.24-to-0.0.26-arm64.wdpatch"
+      ]
+    },
+    {
+      "from_blake3": "861d70554a834d7e6919db11eb87108791edf24634def85e3c8a8011d82e8f08",
+      "from_version_code": 23,
+      "from_version_name": "0.0.23",
+      "patch_blake3": "a320d2078feefef382382d46ef14c113b6275b2868008a376ba6766cb2595214",
+      "patch_size_bytes": 11711650,
+      "urls": [
+        "https://raw.githubusercontent.com/Alpenl/weidu-releases/dist/patches/weidu-0.0.23-to-0.0.26-arm64.wdpatch",
+        "https://github.com/Alpenl/weidu-releases/raw/refs/heads/dist/patches/weidu-0.0.23-to-0.0.26-arm64.wdpatch"
+      ]
+    },
+    {
+      "from_blake3": "77f3ac1080957766f41d17550254c24f843d1216d65cd80134b000e313ee1d61",
+      "from_version_code": 22,
+      "from_version_name": "0.0.22",
+      "patch_blake3": "4d47d99bb2aaaede6ffe1d5ff7f63bbdc6e4246ee9c501176d0f1413c6aec326",
+      "patch_size_bytes": 13251920,
+      "urls": [
+        "https://raw.githubusercontent.com/Alpenl/weidu-releases/dist/patches/weidu-0.0.22-to-0.0.26-arm64.wdpatch",
+        "https://github.com/Alpenl/weidu-releases/raw/refs/heads/dist/patches/weidu-0.0.22-to-0.0.26-arm64.wdpatch"
+      ]
+    }
+  ],
+  "force_update": false,
+  "full": {
+    "abi": "arm64-v8a",
+    "blake3": "3b2d593ba633c9d992209a7cde09938184025a311735cdb94123b84d767add33",
+    "size_bytes": 47341272,
+    "urls": [
+      "https://raw.githubusercontent.com/Alpenl/weidu-releases/dist/packages/weidu-0.0.26-arm64.apk",
+      "https://github.com/Alpenl/weidu-releases/raw/refs/heads/dist/packages/weidu-0.0.26-arm64.apk"
+    ]
+  },
+  "min_supported_code": 1,
+  "public_key_ed25519": "1805092a41aa7c065cc5cfc0e6c0bb6efeca74d6a5da0b2ef372239c7fc63ee3",
+  "published_at": "2026-12-03T16:29:19.604771Z",
+  "release_notes": "· chore(release): prepare v0.0.26\n· docs: record final regression counts, four live services and outstanding device measurements\n· test(opds): exercise authenticated Kavita catalogs and EPUB acquisition\n· build: regenerate bridge metadata after the snapshot writer guard\n· docs: document SQLite v12 migration and downgrade protection\n· fix(sync): preserve cross-chapter positions and guard downgraded clients\n· docs: distinguish v2 history archives from bounded v3 reading positions\n· test(sync): verify encrypted multichunk TXT, EPUB and PDF recovery\n· build: refresh bindings for v3 sparse position snapshots\n· feat(sync): bound causally stable reading-position history\n· docs: archive live server interop and final measured parser and layout benchmarks\n· test(interop): verify OPDS and RSS synchronization against disposable live services\n· ci: share the fixed format corpus replay between local and hosted gates\n· test(formats): replay bounded book, theme and feed property corpora\n· fix(epub): saturate lazy chapter size estimates and align benchmark instructions\n· docs: record measured frozen-corpus baselines and delivered reader and sync capabilities\n· fix(licenses): include bundled OpenCC mappings in the offline attribution list\n· fix(epub): bound deep chapter markup and preflight large archive expansion\n· fix(storage): keep device-only changes off a fresh library database\n· fix(reader): display Unicode vertical punctuation in right-to-left columns",
+  "schema_version": 1,
+  "signature_ed25519": "c8cfd388b35ef64b4d760af33ebeb6de82c7ab172241df7d84c12370391e001d11f11089e2e70a0d27abf11cd2501a53b4f08f5226b05c9b9b8a42faa5a1280f",
+  "version_code": 26,
+  "version_name": "0.0.26"
+}

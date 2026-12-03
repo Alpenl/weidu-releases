@@ -1,0 +1,39 @@
+{
+  "releases": [
+    {
+      "version_name": "0.0.26",
+      "version_code": 26,
+      "apk_rel_path": "packages/weidu-0.0.26-arm64.apk",
+      "size_bytes": 47341272,
+      "blake3": "3b2d593ba633c9d992209a7cde09938184025a311735cdb94123b84d767add33"
+    },
+    {
+      "version_name": "0.0.25",
+      "version_code": 25,
+      "apk_rel_path": "packages/weidu-0.0.25-arm64.apk",
+      "size_bytes": 46291298,
+      "blake3": "607e5688d89400d4688d0534fdc5c4584ded38289b253b80de2cc18bef7fa1da"
+    },
+    {
+      "version_name": "0.0.24",
+      "version_code": 24,
+      "apk_rel_path": "packages/weidu-0.0.24-arm64.apk",
+      "size_bytes": 45177178,
+      "blake3": "7d2d7f991cd7aa0bcad0f27b60c49422ea68e2c06bf60ecfe693dcabbf10c00c"
+    },
+    {
+      "version_name": "0.0.23",
+      "version_code": 23,
+      "apk_rel_path": "packages/weidu-0.0.23-arm64.apk",
+      "size_bytes": 45046119,
+      "blake3": "861d70554a834d7e6919db11eb87108791edf24634def85e3c8a8011d82e8f08"
+    },
+    {
+      "version_name": "0.0.22",
+      "version_code": 22,
+      "apk_rel_path": "packages/weidu-0.0.22-arm64.apk",
+      "size_bytes": 36946732,
+      "blake3": "77f3ac1080957766f41d17550254c24f843d1216d65cd80134b000e313ee1d61"
+    }
+  ]
+}
